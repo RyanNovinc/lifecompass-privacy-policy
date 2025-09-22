@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeCompass Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif; 
+            background: #0A0A0A;
+            color: #FFFFFF;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px 0;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px rgba(74, 144, 226, 0.3);
+        }
+        
+        .compass-icon {
+            width: 50px;
+            height: 50px;
+            fill: white;
+        }
+        
+        h1 { 
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #B0B0B0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #8A8A8A;
+            font-weight: 400;
+        }
+        
+        .last-updated {
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        
+        .content {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 24px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .section h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-number {
+            background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-right: 12px;
+        }
+        
+        .section p {
+            color: #E0E0E0;
+            margin-bottom: 16px;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        .section h3 {
+            color: #FFFFFF;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 24px 0 12px 0;
+        }
+        
+        .data-type {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-left: 4px solid;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        
+        .data-type.account { border-left-color: #3b82f6; }
+        .data-type.local { border-left-color: #10b981; }
+        .data-type.analytics { border-left-color: #f59e0b; }
+        .data-type.ai { border-left-color: #8b5cf6; }
+        
+        .data-type h4 {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .data-icon {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+        }
+        
+        .data-type ul {
+            list-style: none;
+            margin-left: 20px;
+        }
+        
+        .data-type li {
+            color: #B0B0B0;
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .data-type li::before {
+            content: "✓";
+            color: #10b981;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .info-box {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .info-box.warning {
+            background: rgba(245, 158, 11, 0.1);
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+        
+        .info-box p {
+            color: #FFFFFF;
+            margin-bottom: 0;
+            font-weight: 500;
+        }
+        
+        .contact-info {
+            background: rgba(74, 144, 226, 0.1);
+            border: 1px solid rgba(74, 144, 226, 0.3);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+        }
+        
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+        
+        .contact-info strong {
+            color: #4A90E2;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+        
+        .footer-text {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 16px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 24px;
+            }
+            
+            .section h2 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg class="compass-icon" viewBox="0 0 24 24" fill="white">
+                    <!-- Outer circle (matching your app icon) -->
+                    <circle cx="12" cy="12" r="10" fill="none" stroke="white" stroke-width="1.5"/>
+                    <!-- Compass needle pointing northeast (exactly like your app icon) -->
+                    <path d="M12 12 L7 7 L12 4 L17 7 Z" fill="white"/>
+                    <!-- Center dot -->
+                    <circle cx="12" cy="12" r="1" fill="white"/>
+                </svg>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">LifeCompass - Your Personal Life Management Assistant</p>
+            <div class="last-updated">Last Updated: September 2025</div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2><span class="section-number">1</span>Introduction</h2>
+                <p>At LifeCompass, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
+                
+                <div class="info-box">
+                    <p>We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about our policy or practices, please contact us.</p>
+                </div>
+                
+                <p>By using LifeCompass, you agree to the collection and use of information in accordance with this policy.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">2</span>How Your Data is Stored</h2>
+                <p>LifeCompass prioritizes your privacy by storing your personal data locally on your device. We do NOT collect or store your goals, milestones, tasks, notes, AI conversations, time tracking data, or dashboard widgets on our servers.</p>
+                
+                <div class="data-type account">
+                    <h4>Account Information (Minimal Server Storage)</h4>
+                    <ul>
+                        <li>Email address for authentication only</li>
+                        <li>Encrypted account credentials</li>
+                        <li>Subscription status (no payment details)</li>
+                        <li>Basic profile settings</li>
+                    </ul>
+                </div>
+                
+                <div class="data-type local">
+                    <h4>Your Private Data (Stored Locally ONLY)</h4>
+                    <ul>
+                        <li>All your goals and objectives</li>
+                        <li>All your milestones and tasks</li>
+                        <li>All your notes and to-dos</li>
+                        <li>All your AI conversations and personal knowledge documents</li>
+                        <li>All your time tracking and dashboard widgets</li>
+                        <li>All your achievement progress and streaks</li>
+                        <li>Calendar integration preferences (iOS calendar access is optional)</li>
+                    </ul>
+                </div>
+                
+                <div class="data-type analytics">
+                    <h4>Anonymous Analytics (Required)</h4>
+                    <ul>
+                        <li>General app usage patterns (anonymized via Firebase)</li>
+                        <li>Feature popularity and usage statistics</li>
+                        <li>Device type and OS version for compatibility</li>
+                        <li>Crash reports and performance data (no personal content)</li>
+                        <li>Geographic region (country-level only, if provided)</li>
+                    </ul>
+                </div>
+                
+                <div class="data-type ai">
+                    <h4>AI Features (When Using AI Assistant)</h4>
+                    <ul>
+                        <li>AI conversation content (processed via OpenAI API)</li>
+                        <li>Personal knowledge documents uploaded by you</li>
+                        <li>App context summary (goals, milestones, tasks overview)</li>
+                        <li>Ad viewing events for free AI credits</li>
+                    </ul>
+                </div>
+                
+                <div class="info-box warning">
+                    <p><strong>IMPORTANT NOTE:</strong> We do NOT collect or store sensitive financial information. All payments are processed securely through Apple's App Store. Purchase receipts are stored locally on your device for pro feature verification.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">3</span>How We Use Your Information</h2>
+                <p>Since your data is stored locally on your device, we use only minimal server information to:</p>
+                <ul style="list-style: none; margin-left: 0;">
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Provide and maintain app functionality</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Authenticate your account securely</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Enable AI assistant features (processed via OpenAI API, not stored on our servers)</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Process personal knowledge documents for AI context</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Deliver targeted advertisements for free AI credits</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Manage your subscription status</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Improve app performance and features</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Respond to support requests</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✓ Comply with legal obligations</li>
+                </ul>
+                
+                <h3>AI Processing & Personal Knowledge</h3>
+                <div class="info-box">
+                    <p>When you use our AI assistant, your messages are processed via OpenAI's API for immediate response generation. We do NOT store your AI conversations on our servers. When you enable "Personal Knowledge" features, the app can share your app context (goals, milestones, tasks summary) and uploaded documents with the AI for personalized assistance. All original data remains stored locally on your device.</p>
+                </div>
+                
+                <h3>Analytics Collection</h3>
+                <div class="info-box">
+                    <p>By using LifeCompass, you consent to the collection of anonymous usage analytics via Firebase. This helps us understand feature popularity, fix bugs, and improve the app experience. No personal content from your goals, milestones, or tasks is included in this data.</p>
+                </div>
+                
+                <h3>iOS Calendar Integration</h3>
+                <div class="info-box">
+                    <p>When you choose to integrate with your iOS calendar, we access your calendar data solely to provide time-blocking features. This integration is entirely optional and can be disabled at any time through your device settings. Calendar data remains on your device and is not transmitted to our servers.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">4</span>Information Sharing</h2>
+                <p>We do not sell, trade, or rent your personal information to third parties. Since most of your data is stored locally on your device, we only share minimal account information in these situations:</p>
+                
+                <h3>4.1 Service Providers</h3>
+                <p>We work with trusted third-party services to provide app functionality:</p>
+                <ul style="list-style: none; margin-left: 0;">
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• AWS - Database and authentication services</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• AWS Cognito - Secure user authentication</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• OpenAI - AI assistant processing and document analysis</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• Firebase - Anonymous usage analytics and crash reporting</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• Apple App Store - In-app purchase processing</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">• Advertisement networks - For optional ad-supported AI credits</li>
+                </ul>
+                
+                <h3>4.2 Legal Requirements</h3>
+                <p>We may disclose your information if required by law or in response to valid legal requests by public authorities.</p>
+                
+                <h3>4.3 Business Transfers</h3>
+                <p>In the event of a merger, acquisition, or sale of assets, your information may be transferred to the acquiring entity.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">5</span>Data Security</h2>
+                <p>We implement appropriate technical and organizational security measures to protect your personal information:</p>
+                <ul style="list-style: none; margin-left: 0;">
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">🔒 Encryption - Data encrypted in transit and at rest</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">🔑 Secure Authentication - Industry-standard authentication protocols</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">🖥️ Secure Infrastructure - Hosted on secure cloud platforms</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">🔄 Regular Updates - Security patches and vulnerability fixes</li>
+                </ul>
+                
+                <div class="info-box warning">
+                    <p><strong>SECURITY NOTE:</strong> While we implement strong security measures, no method of electronic transmission or storage is 100% secure. We cannot guarantee absolute security of your data.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">6</span>Your Privacy Rights</h2>
+                <p>You have certain rights regarding your personal information. Since most data is stored locally on your device, you have direct control over your information:</p>
+                <ul style="list-style: none; margin-left: 0;">
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">👁️ Access Your Data - Request a copy of your personal information</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">✏️ Update Information - Correct or update your personal data</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">🗑️ Delete Your Account - Request deletion of your account and data</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">💾 Data Portability - Export your locally stored data through the app's backup features</li>
+                </ul>
+                
+                <p>Since your data is stored locally, you can access, update, and delete most information directly in the app. For account-related requests or questions about server-stored information, contact us at Ryan.Novinc@gmail.com.</p>
+                
+                <div class="info-box">
+                    <p><strong>Special Pricing Information:</strong> The first 1,000 users receive lifetime access through our Founder program with special pricing ($0.99, $2.99, or $4.99). After founder spots are filled, the app transitions to monthly subscription pricing. We reserve the right to offer additional special promotions in the future.</p>
+                </div>
+                
+                <div class="info-box">
+                    <p><strong>Third-Party Communities:</strong> LifeCompass provides optional access to Discord communities. Once you join these communities, you are subject to Discord's privacy policy and terms of service. We are not responsible for data handling or privacy practices within third-party platforms.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">7</span>Cookies & Tracking</h2>
+                <p>LifeCompass uses limited tracking technologies to improve your experience:</p>
+                
+                <h3>7.1 Analytics (Required)</h3>
+                <p>We collect anonymous analytics via Firebase to understand app usage patterns, feature popularity, and technical performance. This data is aggregated and does not personally identify you. By using the app, you consent to this collection.</p>
+                
+                <h3>7.2 Advertisement Tracking</h3>
+                <p>When you choose to watch advertisements for free AI credits, we track ad completion events to award credits appropriately. No personal information is shared with advertisers.</p>
+                
+                <h3>7.3 Local Storage</h3>
+                <p>We store certain preferences and data locally on your device to improve app performance and maintain your settings between sessions.</p>
+                
+                <div class="info-box">
+                    <p>Analytics collection is required for app operation and cannot be disabled individually. You can disable app usage entirely by uninstalling the app. This data helps us maintain service quality and fix critical issues.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">8</span>Children's Privacy</h2>
+                <p>LifeCompass is not intended for use by children under the age of 13, in compliance with the Children's Online Privacy Protection Act (COPPA). We do not knowingly collect personal information from children under 13.</p>
+                
+                <p>COPPA regulations require explicit parental consent before collecting any personal information from children under 13. Since we cannot verify age or obtain proper parental consent within our app structure, we must restrict usage to users 13 and older.</p>
+                
+                <p>If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately at Ryan.Novinc@gmail.com so we can delete such information.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">9</span>Changes to This Policy</h2>
+                <p>We may update our Privacy Policy from time to time. We will notify you of any changes by:</p>
+                <ul style="list-style: none; margin-left: 0;">
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">📱 Posting the new Privacy Policy in the app</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">📧 Sending you an email notification for significant changes</li>
+                    <li style="margin-bottom: 8px; color: #E0E0E0;">📅 Updating the "Last updated" date at the top of this policy</li>
+                </ul>
+                
+                <p>Your continued use of LifeCompass after any changes indicates your acceptance of the updated policy.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-number">10</span>Contact Us</h2>
+                <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
+                
+                <div class="contact-info">
+                    <p><strong>Email:</strong> Ryan.Novinc@gmail.com</p>
+                    <p><strong>Address:</strong> 13 Musson Close, Florey, ACT, Canberra 2615</p>
+                    <p><strong>Business:</strong> AppLabs</p>
+                    <p><strong>ABN:</strong> 45 426 853 055</p>
+                    <p><strong>Response Time:</strong> Within 48 hours</p>
+                </div>
+                
+                <p>We take all privacy concerns seriously and will work to address your questions promptly and thoroughly.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p class="footer-text">© 2024 AppLabs • Committed to protecting your privacy and data</p>
+    </div>
+</body>
+</html>
